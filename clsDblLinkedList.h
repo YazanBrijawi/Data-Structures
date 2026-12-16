@@ -108,6 +108,7 @@ public:
         {
             delete Head;
             Head = NULL;
+            _Size--;
             return;
         }
 
@@ -162,16 +163,13 @@ public:
         }
         if (NodeToDelete->next != NULL)
         {
-            NodeToDelete->next->prev = NodeToDelete->prev;
+            NodeToDelete->next->Prev = NodeToDelete->Prev;
         }
-        if (NodeToDelete->prev != NULL)
+        if (NodeToDelete->Prev != NULL)
         {
-            NodeToDelete->prev->next = NodeToDelete->next;
+            NodeToDelete->Prev->next = NodeToDelete->next;
         }
         delete NodeToDelete;
-
-        _Size--;
-
         _Size--;
     }
 

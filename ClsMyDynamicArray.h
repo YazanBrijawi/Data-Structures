@@ -54,7 +54,7 @@ public:
 
     void Reverse()
     {
-        _TempArray = new T[_Size - 2];
+        _TempArray = new T[_Size];
         int j = 0;
         for (int i = _Size - 1; i >= 0; i-- && j++)
         {
@@ -135,9 +135,7 @@ public:
         return true;
     }
 
-    
-
-    bool InsertAt(int Index, T Value)
+        bool InsertAt(int Index, T Value)
     {
         if (Index > _Size || _Size < 0)
         {
